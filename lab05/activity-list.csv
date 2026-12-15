@@ -1,0 +1,23 @@
+id,name,work_package,predecessors,relationship,lag_days,owner,note
+A01,Write and sign the project charter,1.1.1,,,0,PM,Charter signed by the sponsor (Head of IT department)
+A02,Build the WBS and the schedule baseline,1.1.2,A01,FS,0,PM,Plan v1.0 approved by the sponsor = M1; whole team joins the estimating sessions
+A03,Set up repository CI and Docker Compose,1.2.1,A02,FS,0,S2,CI pipeline green on main; docker compose up starts API + Postgres
+A04,Design schema and Flyway migrations,1.2.2,A03,FS,0,S1,Migration V1 applies cleanly on an empty Postgres
+A05,Implement register login and JWT,1.2.3,A04,FS,0,S1,POST /auth/login returns a valid JWT; protected route rejects a missing token
+A06,Implement the quiz CRUD REST API,1.3.1,A04,FS,0,S2,Postman collection passes for create/read/update/delete of quizzes and questions
+A07,Build the quiz editor pages,1.3.2,A06,SS,3,S4,"SS+3: editor pages start once the quiz JSON contract is agreed in the first 3 days of A06; the page saves a quiz through the API"
+A08,Design the session state machine,1.4.1,A04,FS,0,S1,State diagram (lobby/question/closed/results) reviewed by the team
+A09,Implement SessionRegistry and join by code,1.4.1,A08,FS,0,S1,A client joins a session with a 6-digit code; unit tests pass
+A10,Implement question open/close and server timer,1.4.1,A09,FS,0,S1,Host opens a question and the server timer closes it; late answers rejected
+A11,Build the WebSocket STOMP client library,1.4.2,A10,SS,8,S3,"SS+8: client starts once the STOMP topics and message contract are frozen and the server endpoints are testable; library connects, subscribes and reconnects"
+A12,Build the app shell routing and shared UI components,1.4.3,A07,FS,0,S4,Layout + router + button/timer/card components reused by host and play pages
+A13,Build the host console page,1.4.3,"A05,A11,A12",FS,0,S4,"Host logs in, starts a session, opens/closes questions and sees live answer counts"
+A14,Build the student play page,1.4.4,"A05,A11",FS,0,S3,"A phone joins by code, sees the question and submits an answer before the timer ends"
+A15,Implement scoring and the live leaderboard,1.5.1,A10,FS,0,S2,Points by correctness and speed; leaderboard pushed after each question
+A16,Implement results view and CSV export,1.5.2,A15,FS,0,S2,Host downloads a CSV with one row per student and question
+A17,Write integration and end-to-end tests,1.6.1,"A13,A14,A16",FS,0,S1,E2E suite (one full session) runs green in CI
+A18,Write the host guide and student quick-start,1.6.3,A17,FF,0,PM,"FF: the guide can only be finished when the tested build is final, so it finishes with the tests; 2-page PDF for the pilot"
+A19,Run the load test with 100 simulated students,1.6.1,"A13,A14,A16",FS,0,S2,100 simulated clients complete a session; p95 answer latency < 500 ms
+A20,Fix defects and harden security,1.6.1,A17,FS,-2,S3,"FS-2 (lead): defect fixing starts on the first failing tests, 2 days before the test suite is complete; zero open high-severity bugs"
+A21,Deploy the application on the VPS,1.6.2,"A19,A20,VPS",FS,0,S2,"EXTERNAL dependency: VPS provisioned by the IT department; app reachable over HTTPS on gicitc.com"
+A22,Run the pilot with 50 students,1.6.3,"A18,A21",FS,5,PM,"FS+5 = visible schedule reserve owned by the PM (not padding); 50 students play one full session and results are exported"
