@@ -1,0 +1,16 @@
+id,normal_d,crash_d,normal_h,crash_h,slope_h_per_day,max_saving_d,fast_track
+A01,4,4,32,32,0,0,
+A02,5,3,160,190,=(E3-D3)/(B3-C3),=B3-C3,
+A03,3,3,24,24,0,0,
+A04,6,4,48,78,=(E5-D5)/(B5-C5),=B5-C5,
+A08,3,1,24,54,=(E6-D6)/(B6-C6),=B6-C6,
+A09,5,1,40,88,=(E7-D7)/(B7-C7),=B7-C7,
+A10,7,3,56,104,=(E8-D8)/(B8-C8),=B8-C8,"A10-A11 SS+8 -> SS+4: -4 d, rework risk (client builds against unstable STOMP contract)"
+A11,9,7,72,92,=(E9-D9)/(B9-C9),=B9-C9,
+A13,7,5,56,76,=(E10-D10)/(B10-C10),=B10-C10,
+A14,7,5,56,76,=(E11-D11)/(B11-C11),=B11-C11,
+A17,6,6,48,48,0,0,
+A19,7,4,56,116,=(E13-D13)/(B13-C13),=B13-C13,
+A20,4,1,32,92,=(E14-D14)/(B14-C14),=B14-C14,"A17-A20 FS-2 already active; further lead adds defect-churn rework risk"
+A21,3,3,24,24,0,0,
+A22,3,3,96,96,0,0,"A21-A22 FS+5 is visible reserve (not padding); trimming consumes buffer"
