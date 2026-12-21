@@ -1,0 +1,24 @@
+id,name,O,M,P,E,sigma,var,duration_days,people,effort_h,comment
+A01,Write and sign the project charter,3,4,5,4.00,0.33,0.11,4,1,32,
+A02,Build the WBS and the schedule baseline,4,5,8,5.33,0.67,0.44,5,4,160,
+A03,Set up repository CI and Docker Compose,2,3,5,3.17,0.50,0.25,3,1,24,
+A04,Design schema and Flyway migrations,4,6,10,6.33,1.00,1.00,6,1,48,
+A05,Implement register login and JWT,5,7,11,7.33,1.00,1.00,7,1,56,P >= 1.5x M for auth/JWT edge cases
+A06,Implement the quiz CRUD REST API,4,6,9,6.17,0.83,0.69,6,1,48,
+A07,Build the quiz editor pages,4,6,9,6.17,0.83,0.69,6,1,48,
+A08,Design the session state machine,2,3,5,3.17,0.50,0.25,3,1,24,
+A09,Implement SessionRegistry and join by code,4,5,8,5.33,0.67,0.44,5,1,40,
+A10,Implement question open/close and server timer,4,6,11,6.50,1.17,1.36,7,1,56,Timer and concurrency edge cases
+A11,Build the WebSocket STOMP client library,6,8,15,8.83,1.50,2.25,9,1,72,P >= 1.5x M for STOMP reconnect/proxy
+A12,Build the app shell routing and shared UI components,3,5,8,5.17,0.83,0.69,5,1,40,
+A13,Build the host console page,5,7,10,7.17,0.83,0.69,7,1,56,
+A14,Build the student play page,5,7,11,7.33,1.00,1.00,7,1,56,
+A15,Implement scoring and the live leaderboard,4,6,9,6.17,0.83,0.69,6,1,48,
+A16,Implement results view and CSV export,3,4,7,4.33,0.67,0.44,4,1,32,
+A17,Write integration and end-to-end tests,4,6,10,6.33,1.00,1.00,6,1,48,
+A18,Write the host guide and student quick-start,2,3,5,3.17,0.50,0.25,3,1,24,Finishes with A17 (FF)
+A19,Run the load test with 100 simulated students,4,6,12,6.67,1.33,1.78,7,1,56,High variance on load/latency tuning
+A20,Fix defects and harden security,3,4,7,4.33,0.67,0.44,4,1,32,Starts 2d before A17 finishes (FS-2)
+A21,Deploy the application on the VPS,2,3,5,3.17,0.50,0.25,3,1,24,Depends on A19 A20 and external VPS
+A22,Run the pilot with 50 students,2,3,5,3.17,0.50,0.25,3,4,96,Followed by 5d reserve (FS+5)
+TOTAL,,,,,,,,,124,,1244,Formulas: E=(O+4M+P)/6; sigma=(P-O)/6; var=sigma^2; dur=ROUND(E,0); effort_h=dur*people*8; TOTAL effort_h=SUM(K2:K23)
