@@ -1,0 +1,29 @@
+ID,WBS,Activity,Resource,Hours,Rate,Labour,NonLabour,Total,Weeks
+A01,1.1,Write and sign the project charter,Student,32,5,160,0,160,1
+A02,1.1,Build the WBS and the schedule baseline,Student,160,5,800,0,800,1-2
+A03,1.2,Set up repository CI and Docker Compose,Student,24,5,120,0,120,2-3
+A04,1.2,Design schema and Flyway migrations,Student,48,5,240,0,240,3-4
+A05,1.2,Implement register login and JWT,Student,56,5,280,0,280,4-6
+A06,1.3,Implement the quiz CRUD REST API,Student,48,5,240,0,240,4-5
+A07,1.3,Build the quiz editor pages,Student,48,5,240,0,240,5-6
+A08,1.4,Design the session state machine,Student,24,5,120,0,120,4-5
+A09,1.4,Implement SessionRegistry and join by code,Student,40,5,200,0,200,5-6
+A10,1.4,Implement question open/close and server timer,Student,56,5,280,0,280,6-7
+A11,1.4,Build the WebSocket STOMP client library,Student,72,5,360,0,360,7-9
+A12,1.4,Build the app shell routing and shared UI components,Student,40,5,200,0,200,6-7
+A13,1.4,Build the host console page,Student,56,5,280,0,280,9-10
+A14,1.4,Build the student play page,Student,56,5,280,0,280,9-10
+A15,1.5,Implement scoring and the live leaderboard,Student,48,5,240,0,240,7-8
+A16,1.5,Implement results view and CSV export,Student,32,5,160,0,160,8-9
+A17,1.6,Write integration and end-to-end tests,Student,48,5,240,0,240,11-12
+A18,1.6,Write the host guide and student quick-start,Student,24,5,120,0,120,11-12
+A19,1.6,Run the load test with 100 simulated students,Student,56,5,280,0,280,11-12
+A20,1.6,Fix defects and harden security,Student,32,5,160,0,160,11-12
+A21,1.6,Deploy the application on the VPS,Student,24,5,120,0,120,12-13
+A22,1.6,Run the pilot with 50 students,Student,96,5,480,0,480,14
+P01,1.1,Weekly supervision and status meeting (2 h x 14 wk),Lecturer,28,20,560,0,560,1-14
+P02,1.1,Weekly stand-ups (0.5 h x 4 students x 14 wk),Student,28,5,140,0,140,1-14
+N01,11,Linode Shared 4 GB VPS (4 monthly bills),Cash,0,0,0,100,100,"1,5,9,13"
+N02,11,Domain gicitc.com (1 annual renewal),Cash,0,0,0,15,15,1
+N03,11,Paid tools (icon set and load-test credit),Cash,0,0,0,45,45,3
+TOTAL,,,,1176,,6300,160,6460,

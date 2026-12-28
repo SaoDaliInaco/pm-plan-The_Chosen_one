@@ -1,0 +1,30 @@
+ID,Activity,Total,W1,W2,W3,W4,W5,W6,W7,W8,W9,W10,W11,W12,W13,W14,Check
+A01,Write and sign the project charter,160,160,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+A02,Build the WBS and the schedule baseline,800,400,400,0,0,0,0,0,0,0,0,0,0,0,0,0
+A03,Set up repository CI and Docker Compose,120,0,60,60,0,0,0,0,0,0,0,0,0,0,0,0
+A04,Design schema and Flyway migrations,240,0,0,120,120,0,0,0,0,0,0,0,0,0,0,0
+A05,Implement register login and JWT,280,0,0,0,93,93,94,0,0,0,0,0,0,0,0,0
+A06,Implement the quiz CRUD REST API,240,0,0,0,120,120,0,0,0,0,0,0,0,0,0,0
+A07,Build the quiz editor pages,240,0,0,0,0,120,120,0,0,0,0,0,0,0,0,0
+A08,Design the session state machine,120,0,0,0,60,60,0,0,0,0,0,0,0,0,0,0
+A09,Implement SessionRegistry and join by code,200,0,0,0,0,100,100,0,0,0,0,0,0,0,0,0
+A10,Implement question open/close and server timer,280,0,0,0,0,0,140,140,0,0,0,0,0,0,0,0
+A11,Build the WebSocket STOMP client library,360,0,0,0,0,0,0,120,120,120,0,0,0,0,0,0
+A12,Build the app shell routing and shared UI components,200,0,0,0,0,0,100,100,0,0,0,0,0,0,0,0
+A13,Build the host console page,280,0,0,0,0,0,0,0,0,140,140,0,0,0,0,0
+A14,Build the student play page,280,0,0,0,0,0,0,0,0,140,140,0,0,0,0,0
+A15,Implement scoring and the live leaderboard,240,0,0,0,0,0,0,120,120,0,0,0,0,0,0,0
+A16,Implement results view and CSV export,160,0,0,0,0,0,0,0,80,80,0,0,0,0,0,0
+A17,Write integration and end-to-end tests,240,0,0,0,0,0,0,0,0,0,0,120,120,0,0,0
+A18,Write the host guide and student quick-start,120,0,0,0,0,0,0,0,0,0,0,60,60,0,0,0
+A19,Run the load test with 100 simulated students,280,0,0,0,0,0,0,0,0,0,0,140,140,0,0,0
+A20,Fix defects and harden security,160,0,0,0,0,0,0,0,0,0,0,80,80,0,0,0
+A21,Deploy the application on the VPS,120,0,0,0,0,0,0,0,0,0,0,0,60,60,0,0
+A22,Run the pilot with 50 students,480,0,0,0,0,0,0,0,0,0,0,0,0,0,480,0
+P01,Weekly supervision and status meeting (2 h x 14 wk),560,40,40,40,40,40,40,40,40,40,40,40,40,40,40,0
+P02,Weekly stand-ups (0.5 h x 4 students x 14 wk),140,10,10,10,10,10,10,10,10,10,10,10,10,10,10,0
+N01,Linode Shared 4 GB VPS (4 monthly bills),100,25,0,0,0,25,0,0,0,25,0,0,0,25,0,0
+N02,Domain gicitc.com (1 annual renewal),15,15,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N03,Paid tools (icon set and load-test credit),45,0,0,45,0,0,0,0,0,0,0,0,0,0,0,0
+Weekly PV,,6460,650,510,275,443,568,604,530,370,555,330,450,510,135,530,0
+Cumulative PV,,,650,1160,1435,1878,2446,3050,3580,3950,4505,4835,5285,5795,5930,6460,
